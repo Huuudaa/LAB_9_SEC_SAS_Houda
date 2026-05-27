@@ -1,0 +1,9 @@
+DataSyncService
+  Etat : Exporte (android:exported="true")
+  Permission requise : Aucune
+  Intent-filter : Aucun
+  Risque : Demarrage par une application tierce sans restriction
+  Severite : Moyenne
+
+--- Commande Drozer utilisee ---
+dz> run app.service.info -a com.example.vulnerableapp

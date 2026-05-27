@@ -1,0 +1,20 @@
+UserDataProvider
+  Etat : Exporte (android:exported="true")
+  Permission de lecture : Aucune (null)
+  Permission d'ecriture : Aucune (null)
+  Autorite : com.example.vulnerableapp.provider.userdata
+  Grant Uri Permissions : false
+  Multiprocess : false
+  Risque : Lecture et ecriture libres par toute application
+  Severite : Critique
+
+--- URI accessibles identifiees ---
+content://com.example.vulnerableapp.provider.userdata/users
+content://com.example.vulnerableapp.provider.userdata/users/1
+content://com.example.vulnerableapp.provider.userdata/contacts
+
+--- Commandes Drozer utilisees ---
+dz> run app.provider.info -a com.example.vulnerableapp
+dz> run app.provider.info -a com.example.vulnerableapp -p
+dz> run scanner.provider.finduris -a com.example.vulnerableapp
+dz> run app.provider.finduri com.example.vulnerableapp

@@ -1,0 +1,9 @@
+BootReceiver
+  Etat : Exporte (android:exported="true")
+  Permission requise : Aucune
+  Intent-filter : Action android.intent.action.BOOT_COMPLETED
+  Risque : Declenchement par un intent malveillant externe
+  Severite : Faible
+
+--- Commande Drozer utilisee ---
+dz> run app.broadcast.info -a com.example.vulnerableapp

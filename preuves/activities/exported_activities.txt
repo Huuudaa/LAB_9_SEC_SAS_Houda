@@ -1,0 +1,24 @@
+LoginActivity
+  Etat : Exporte (android:exported="true")
+  Permission requise : Aucune
+  Intent-filter : Action MAIN / Category LAUNCHER (point d'entree de l'application)
+  Risque : Accessible depuis n'importe quelle application tierce
+  Severite : Elevee
+
+UserProfileActivity
+  Etat : Exporte (android:exported="true")
+  Permission requise : com.example.vulnerableapp.permission.ACCESS_PROFILE (niveau normal - insuffisant)
+  Intent-filter : Aucun
+  Risque : Permission obtenue automatiquement par toute application tierce
+  Severite : Moyenne
+
+DashboardActivity
+  Etat : Exporte (android:exported="true")
+  Permission requise : Aucune
+  Intent-filter : Aucun
+  Risque : Acces direct possible sans authentification
+  Severite : Elevee
+
+--- Commande Drozer utilisee ---
+dz> run app.activity.info -a com.example.vulnerableapp
+dz> run app.activity.info -a com.example.vulnerableapp -i

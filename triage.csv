@@ -1,0 +1,8 @@
+ID,Composant,Vulnerabilite,Confiance,Severite,Impact,Recommandation,Statut
+V1,LoginActivity,Exportee sans protection,Elevee,Elevee,Contournement d'authentification,Definir exported=false pour DashboardActivity et valider l'acces a LoginActivity,A corriger
+V2,UserDataProvider,URI accessibles sans permission,Elevee,Critique,Fuite de donnees utilisateur,Ajouter permission de lecture/ecriture de niveau signature,A corriger
+V3,DataSyncService,Service exporte sans validation d'intent,Moyenne,Moyenne,Execution de synchronisation non autorisee,Implémenter validation d'intent et ajouter permission de niveau signature,A corriger
+V4,BootReceiver,Receiver exporte sans validation d'intent,Elevee,Faible,Declenchement non autorise au demarrage,Ajouter validation stricte de l'action et permission RECEIVE_BOOT_COMPLETED,A surveiller
+V5,UserProfileActivity,Protection par permission de niveau insuffisant,Elevee,Moyenne,Acces non autorise aux donnees de profil utilisateur,Declarer la permission ACCESS_PROFILE avec protectionLevel=signature,A corriger
+V6,Application globale,Mode debug active (android:debuggable=true),Elevee,Elevee,Acces etendu via ADB en production,Desactiver android:debuggable avant mise en production,A corriger
+V7,Application globale,Sauvegarde ADB activee (android:allowBackup=true),Moyenne,Moyenne,Extraction des donnees locales sans root,Definir android:allowBackup=false,A corriger
